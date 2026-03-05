@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<presentation availableOffline="1" guid="AC13F568-7A97-441E-A0A3-91471A1D4844" version="0">
+	<info>
+		<title>5CauHoi</title>
+		<description/>
+	</info>
+	<files index="id24" thumbnail="id20" totalSize="2914013">
+		<file id="id0">data/apple-touch-icon.png</file>
+		<file id="id1">data/browsersupport.js</file>
+		<file id="id2">data/favicon.ico</file>
+		<file id="id3">data/fonts/fnt0.woff</file>
+		<file id="id4">data/fonts/fnt1.woff</file>
+		<file id="id5">data/fonts/fnt2.woff</file>
+		<file id="id6">data/fonts/fnt3.woff</file>
+		<file id="id7">data/fonts/fnt4.woff</file>
+		<file id="id8">data/fonts/fnt5.woff</file>
+		<file id="id9">data/fonts/fnt6.woff</file>
+		<file id="id10">data/html5-unsupported.html</file>
+		<file id="id11">data/html5.png</file>
+		<file id="id12">data/images/img-05896d128faae07bc7a3ca309358014b2a40c3bf.jpg</file>
+		<file id="id13">data/images/img-3a3236ef8242439aa6fd1ab196132f732f90f8b9.png</file>
+		<file id="id14">data/images/img-3eda845b7fa1b419bfd9818748b687a718fe8592.png</file>
+		<file id="id15">data/images/img-63a6958de320d8fd592670813e8507063f206eab.jpg</file>
+		<file id="id16">data/images/img-b4d8b698a42df5a323f9cd9cfe14462c4f70bea0.jpg</file>
+		<file id="id17">data/images/img-ecc4ed3641c04e851ca1b8f0b10429a9a6528c98.png</file>
+		<file id="id18">data/ismplayer/app_store2x.png</file>
+		<file id="id19">data/ismplayer/play.svg</file>
+		<file id="id20">data/ismplayer/preview.png</file>
+		<file id="id21">data/ismplayer/style.css</file>
+		<file id="id22">data/ismplayer/style_mini.css</file>
+		<file id="id23">data/player.js</file>
+		<file id="id24">index.html</file>
+		<file id="id25">ismplayer.html</file>
+		<file id="id26">preview.png</file>
+	</files>
+</presentation>
+
